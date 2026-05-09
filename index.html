@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>TechShop</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@300;400;500;600&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  
+<div id="pageLoader"></div>
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar">
+
+  <div class="logo">⚡ TechShop</div>
+
+  <div class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="#products">Products</a>
+    <a href="#services">Services</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <div class="nav-right">
+
+    <div class="search-box">
+      <input type="text" placeholder="Search..." id="searchInput">
+      <button class="search-btn">
+        🔍
+      </button>
+    </div>
+
+    <a href="cart.html" class="cart-btn">
+      🛒 <span id="cartCount">0</span>
+    </a>
+
+  </div>
+
+  <button class="menu-toggle" id="menuToggle">☰</button>
+
+</nav>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  
+<div class="hero-slide active"
+style="background-image:url('images/modern.jpg')"></div>
+
+<div class="hero-slide"
+style="background-image:url('images/drone.jpg')"></div>
+
+<div class="hero-slide"
+style="background-image:url('images/gadget.jpg')"></div>
+
+<div class="hero-slide"
+style="background-image:url('images/home2.jpg')"></div>
+ <div class="overlay"></div>
+
+  <div class="hero-content">
+
+    <small>Next Generation Electronics</small>
+
+    <h1>Welcome to <span>TechShop</span></h1>
+
+    <p>Premium smartphones, laptops, gaming gear & accessories.</p>
+
+    <div class="hero-buttons">
+      <a href="#products" class="btn-primary">Shop Now</a>
+      <a href="about.html" class="btn-secondary">Learn More</a>
+    </div>
+
+  </div>
+
+</section>
+<!-- =========================
+     TRENDING PRODUCTS
+========================= -->
+<section id="products" class="products-section">
+
+  <div class="container">
+
+    <h2 class="section-title">
+      Trending <span>Products</span>
+    </h2>
+
+    <p class="section-subtitle">
+      Discover the latest smartphones, laptops, and gadgets from top global brands.
+    </p>
+
+    <div id="productTrack" class="product-track"></div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     SHOP ALL PRODUCTS
+========================= -->
+<section class="catalog-section">
+
+  <div class="container">
+
+    <h2 class="section-title">
+      Shop All <span>Products</span>
+    </h2>
+
+    <p class="section-subtitle">
+      Browse our full collection of electronics and premium tech devices.
+    </p>
+
+    <div id="catalogContainer" class="catalog-grid"></div>
+
+  </div>
+
+</section>
+<!-- =========================
+     SERVICES SECTION
+========================= -->
+<section class="services-section">
+
+  <div class="container">
+
+    <div class="services-header">
+      <small>OUR SERVICES</small>
+
+      <h2>
+        Premium Services For Modern Technology
+      </h2>
+
+      <p>
+        TechShop provides high-quality electronics services and support
+        to ensure the best shopping experience for every customer.
+      </p>
+    </div>
+
+    <div class="services-grid">
+
+      <!-- SERVICE -->
+      <div class="service-card">
+        <div class="service-icon">
+          <i class="fas fa-truck"></i>
+        </div>
+
+        <h3>Fast Delivery</h3>
+
+        <p>
+          Safe and fast worldwide shipping for all electronics and gadgets.
+        </p>
+      </div>
+
+      <!-- SERVICE -->
+      <div class="service-card">
+        <div class="service-icon">
+          <i class="fas fa-shield-halved"></i>
+        </div>
+
+        <h3>Secure Payment</h3>
+
+        <p>
+          Protected payment system with secure checkout experience.
+        </p>
+      </div>
+
+      <!-- SERVICE -->
+      <div class="service-card">
+        <div class="service-icon">
+          <i class="fas fa-headset"></i>
+        </div>
+
+        <h3>24/7 Support</h3>
+
+        <p>
+          Professional support team ready to help customers anytime.
+        </p>
+      </div>
+
+      <!-- SERVICE -->
+      <div class="service-card">
+        <div class="service-icon">
+          <i class="fas fa-laptop"></i>
+        </div>
+
+        <h3>Latest Devices</h3>
+
+        <p>
+          Explore modern laptops, smartphones, and smart accessories.
+        </p>
+      </div>
+
+      <!-- SERVICE -->
+      <div class="service-card">
+        <div class="service-icon">
+          <i class="fas fa-tags"></i>
+        </div>
+
+        <h3>Best Prices</h3>
+
+        <p>
+          Affordable prices and exclusive deals on premium tech products.
+        </p>
+      </div>
+
+      <!-- SERVICE -->
+      <div class="service-card">
+        <div class="service-icon">
+          <i class="fas fa-star"></i>
+        </div>
+
+        <h3>Trusted Quality</h3>
+
+        <p>
+          Original products from trusted global electronics brands.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+<!-- =========================
+     ABOUT SECTION
+========================= -->
+<section class="about-home">
+
+  <div class="about-container">
+
+    <!-- IMAGE -->
+<div class="about-image">
+  <img 
+    src="/images/modern tec.jpg"
+    alt="Electronics gadget shop">
+</div>
+    <!-- INFO -->
+    <div class="about-content">
+
+      <small>ABOUT TECHSHOP</small>
+
+      <h2>
+        Modern Technology <span>For Everyday Life</span>
+      </h2>
+
+      <p>
+        TechShop is a modern electronics store that provides premium smartphones,
+        laptops, gaming accessories, smart watches, and the latest gadgets from
+        trusted global brands.
+      </p>
+
+      <p>
+        We focus on quality products, affordable prices, and fast delivery to
+        create the best online shopping experience for tech lovers.
+      </p>
+
+      <div class="about-features">
+
+        <div class="feature-box">
+          <h3>10K+</h3>
+          <span>Customers</span>
+        </div>
+
+        <div class="feature-box">
+          <h3>200+</h3>
+          <span>Products</span>
+        </div>
+
+        <div class="feature-box">
+          <h3>24/7</h3>
+          <span>Support</span>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- =========================
+     CONTACT SECTION
+========================= -->
+<section class="contact-section">
+
+  <div class="container">
+
+    <div class="contact-wrapper">
+
+      <!-- IMAGE SIDE -->
+      <div class="contact-image">
+
+        <img src="images/contact.jpg"
+             alt="Customer support">
+
+      </div>
+
+      <!-- FORM SIDE -->
+      <div class="contact-form-box">
+
+        <small>CONTACT US</small>
+
+        <h2>
+          Let’s Talk About <span>Your Needs</span>
+        </h2>
+
+        <p>
+          Have questions about products, orders, or delivery?
+          Our support team is always ready to help you.
+        </p>
+
+        <form id="contactForm">
+
+          <div class="input-group">
+            <input type="text" placeholder="Your Name" required>
+          </div>
+
+          <div class="input-group">
+            <input type="email" placeholder="Your Email" required>
+          </div>
+
+          <div class="input-group">
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+          </div>
+
+          <button type="submit">
+            Send Message
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+  </div>
+<!-- =========================
+     FOOTER
+========================= -->
+<footer class="tech-footer">
+
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <!-- BRAND -->
+      <div class="footer-box">
+        <h2> TechShop</h2>
+        <p>
+          A modern electronics store offering smartphones, laptops,
+          gaming gear, and smart gadgets from top global brands.
+        </p>
+      </div>
+
+      <!-- LINKS -->
+      <div class="footer-box">
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html">Cart</a>
+      </div>
+
+      <!-- CATEGORIES -->
+      <div class="footer-box">
+        <h3>Categories</h3>
+        <a href="#">Smartphones</a>
+        <a href="#">Laptops</a>
+        <a href="#">Gaming</a>
+        <a href="#">Accessories</a>
+      </div>
+
+      <!-- CONTACT -->
+      <div class="footer-box">
+        <h3>Contact</h3>
+
+        <p><i class="fas fa-location-dot"></i> Tech City Store</p>
+        <p><i class="fas fa-phone"></i> +93 700 123 456</p>
+        <p><i class="fas fa-envelope"></i> support@techshop.com</p>
+
+        <div class="social-icons">
+          <i class="fab fa-facebook-f"></i>
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-x-twitter"></i>
+          <i class="fab fa-linkedin-in"></i>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 TechShop. All Rights Reserved.
+    </div>
+
+  </div>
+
+</footer>
+<!-- THEME SWITCHER -->
+<div class="theme-switcher">
+
+  <button onclick="changeTheme('#00d4ff')"></button>
+
+  <button onclick="changeTheme('#8b5cf6')"></button>
+
+  <button onclick="changeTheme('#00ff99')"></button>
+
+  <button onclick="changeTheme('#ff3b3b')"></button>
+
+</div>
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

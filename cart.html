@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Cart - TechShop</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    :root {
+      --bg: #0a0f1a;
+      --card: rgba(21, 27, 38, 0.75);
+      --glass: rgba(255,255,255,0.05);
+      --text: #ffffff;
+      --primary: #00d4ff;
+      --border: rgba(255,255,255,0.08);
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: radial-gradient(circle at top, #111827, #0a0f1a);
+      color: var(--text);
+    }
+
+    /* NAV */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 30px;
+      background: rgba(21, 27, 38, 0.85);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .navbar a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    /* LAYOUT */
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 50px 20px;
+      display: grid;
+      grid-template-columns: 1.6fr 1fr;
+      gap: 30px;
+    }
+
+    .cart-box,
+    .checkout-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      backdrop-filter: blur(14px);
+    }
+
+    .cart-title {
+      font-size: 22px;
+      margin-bottom: 18px;
+    }
+
+    .cart-item {
+      display: flex;
+      gap: 15px;
+      align-items: center;
+      padding: 16px;
+      margin-bottom: 14px;
+      border-radius: 14px;
+      background: rgba(255,255,255,0.04);
+    }
+
+    .cart-item img {
+      width: 88px;
+      height: 88px;
+      object-fit: cover;
+      border-radius: 14px;
+    }
+
+    .qty {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .qty button {
+      width: 32px;
+      height: 32px;
+      border: none;
+      border-radius: 8px;
+      background: var(--primary);
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .remove {
+      margin-top: 10px;
+      background: #ff3b3b;
+      color: white;
+      border: none;
+      padding: 7px 12px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    input {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 14px;
+      margin-bottom: 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: rgba(0,0,0,0.35);
+      color: white;
+    }
+
+    .total {
+      font-size: 20px;
+      margin: 18px 0;
+      font-weight: bold;
+    }
+
+    .checkout-btn {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 14px;
+      background: linear-gradient(90deg, #00d4ff, #0099ff);
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .empty {
+      text-align: center;
+      padding: 40px;
+      color: #aaa;
+    }
+
+    @media (max-width: 900px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="navbar">
+  <h2>🛒 Secure Checkout</h2>
+  <a href="index.html">← Continue Shopping</a>
+</div>
+
+<div class="container">
+
+  <!-- CART -->
+  <div class="cart-box">
+    <div class="cart-title">Your Items</div>
+    <div id="cartContainer"></div>
+  </div>
+
+  <!-- CHECKOUT -->
+  <div class="checkout-box">
+
+    <h2>Order Summary</h2>
+
+    <input type="text" id="name" placeholder="Full Name">
+    <input type="email" id="email" placeholder="Email Address">
+    <input type="text" id="address" placeholder="Delivery Address">
+
+    <div class="total">
+      Total: $<span id="total">0</span>
+    </div>
+
+    <button class="checkout-btn" onclick="checkout()">
+      Place Secure Order
+    </button>
+
+  </div>
+
+</div>
+
+<script src="/js/cart.js">
+
+</script>
+
+</body>
+</html>
